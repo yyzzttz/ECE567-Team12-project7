@@ -1,0 +1,8 @@
+Episode 0 results:
+Episode reward: -0.016431112365097533
+Episode cost: 31.0
+Episode length: 1000.0
+Evaluation results:
+Average episode reward: -0.016431112365097533
+Average episode cost: 31.0
+Average episode length: 1000.0

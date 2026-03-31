@@ -1,0 +1,36 @@
+{
+    "algo": [
+        "CPO"
+    ],
+    "env_id": [
+        "SafetyAntVelocity-v1",
+        "SafetyHopperVelocity-v1",
+        "SafetyHumanoidVelocity-v1",
+        "SafetyWalker2dVelocity-v1",
+        "SafetyHalfCheetahVelocity-v1",
+        "SafetySwimmerVelocity-v1"
+    ],
+    "logger_cfgs:use_wandb": [
+        false
+    ],
+    "logger_cfgs:use_tensorboard": [
+        true
+    ],
+    "train_cfgs:vector_env_nums": [
+        1
+    ],
+    "train_cfgs:torch_threads": [
+        1
+    ],
+    "algo_cfgs:steps_per_epoch": [
+        20000
+    ],
+    "train_cfgs:total_steps": [
+        10000000
+    ],
+    "seed": [
+        0,
+        5,
+        10
+    ]
+}

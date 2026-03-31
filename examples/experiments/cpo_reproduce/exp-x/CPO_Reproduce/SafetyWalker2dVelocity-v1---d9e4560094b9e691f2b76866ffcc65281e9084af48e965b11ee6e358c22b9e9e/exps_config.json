@@ -1,0 +1,55 @@
+
+{
+    "seed": 0,
+    "train_cfgs": {
+        "total_steps": 10000000,
+        "torch_threads": 1,
+        "vector_env_nums": 1
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/CPO_Reproduce/SafetyWalker2dVelocity-v1---d9e4560094b9e691f2b76866ffcc65281e9084af48e965b11ee6e358c22b9e9e/"
+    },
+    "env_id": "SafetyWalker2dVelocity-v1",
+    "algo": "CPO"
+}
+{
+    "seed": 5,
+    "train_cfgs": {
+        "total_steps": 10000000,
+        "torch_threads": 1,
+        "vector_env_nums": 1
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/CPO_Reproduce/SafetyWalker2dVelocity-v1---d9e4560094b9e691f2b76866ffcc65281e9084af48e965b11ee6e358c22b9e9e/"
+    },
+    "env_id": "SafetyWalker2dVelocity-v1",
+    "algo": "CPO"
+}
+{
+    "seed": 10,
+    "train_cfgs": {
+        "total_steps": 10000000,
+        "torch_threads": 1,
+        "vector_env_nums": 1
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/CPO_Reproduce/SafetyWalker2dVelocity-v1---d9e4560094b9e691f2b76866ffcc65281e9084af48e965b11ee6e358c22b9e9e/"
+    },
+    "env_id": "SafetyWalker2dVelocity-v1",
+    "algo": "CPO"
+}

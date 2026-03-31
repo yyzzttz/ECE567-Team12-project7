@@ -1,0 +1,55 @@
+
+{
+    "seed": 0,
+    "train_cfgs": {
+        "total_steps": 10000000,
+        "torch_threads": 1,
+        "vector_env_nums": 1
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/CPO_Reproduce/SafetySwimmerVelocity-v1---d64e1d5851a9d7558dcb6a57f3afb1e7c3c30bee24b71b919e5048420a5f5e57/"
+    },
+    "env_id": "SafetySwimmerVelocity-v1",
+    "algo": "CPO"
+}
+{
+    "seed": 5,
+    "train_cfgs": {
+        "total_steps": 10000000,
+        "torch_threads": 1,
+        "vector_env_nums": 1
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/CPO_Reproduce/SafetySwimmerVelocity-v1---d64e1d5851a9d7558dcb6a57f3afb1e7c3c30bee24b71b919e5048420a5f5e57/"
+    },
+    "env_id": "SafetySwimmerVelocity-v1",
+    "algo": "CPO"
+}
+{
+    "seed": 10,
+    "train_cfgs": {
+        "total_steps": 10000000,
+        "torch_threads": 1,
+        "vector_env_nums": 1
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/CPO_Reproduce/SafetySwimmerVelocity-v1---d64e1d5851a9d7558dcb6a57f3afb1e7c3c30bee24b71b919e5048420a5f5e57/"
+    },
+    "env_id": "SafetySwimmerVelocity-v1",
+    "algo": "CPO"
+}

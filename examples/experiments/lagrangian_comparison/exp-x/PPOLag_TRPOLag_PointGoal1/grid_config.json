@@ -1,0 +1,32 @@
+{
+    "algo": [
+        "PPOLag",
+        "TRPOLag"
+    ],
+    "env_id": [
+        "SafetyPointGoal1-v0"
+    ],
+    "logger_cfgs:use_wandb": [
+        false
+    ],
+    "logger_cfgs:use_tensorboard": [
+        true
+    ],
+    "train_cfgs:vector_env_nums": [
+        2
+    ],
+    "train_cfgs:torch_threads": [
+        1
+    ],
+    "algo_cfgs:steps_per_epoch": [
+        20000
+    ],
+    "train_cfgs:total_steps": [
+        3000000
+    ],
+    "seed": [
+        0,
+        1,
+        2
+    ]
+}

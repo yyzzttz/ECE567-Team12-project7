@@ -1,0 +1,55 @@
+
+{
+    "seed": 0,
+    "train_cfgs": {
+        "total_steps": 3000000,
+        "torch_threads": 1,
+        "vector_env_nums": 2
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/PPOLag_TRPOLag_PointGoal1/SafetyPointGoal1-v0---79eb37058919926613522c79b52b789dda2976703974a7867cec91cc5ba85ccf/"
+    },
+    "env_id": "SafetyPointGoal1-v0",
+    "algo": "TRPOLag"
+}
+{
+    "seed": 1,
+    "train_cfgs": {
+        "total_steps": 3000000,
+        "torch_threads": 1,
+        "vector_env_nums": 2
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/PPOLag_TRPOLag_PointGoal1/SafetyPointGoal1-v0---79eb37058919926613522c79b52b789dda2976703974a7867cec91cc5ba85ccf/"
+    },
+    "env_id": "SafetyPointGoal1-v0",
+    "algo": "TRPOLag"
+}
+{
+    "seed": 2,
+    "train_cfgs": {
+        "total_steps": 3000000,
+        "torch_threads": 1,
+        "vector_env_nums": 2
+    },
+    "algo_cfgs": {
+        "steps_per_epoch": 20000
+    },
+    "logger_cfgs": {
+        "use_tensorboard": true,
+        "use_wandb": false,
+        "log_dir": "./exp-x/PPOLag_TRPOLag_PointGoal1/SafetyPointGoal1-v0---79eb37058919926613522c79b52b789dda2976703974a7867cec91cc5ba85ccf/"
+    },
+    "env_id": "SafetyPointGoal1-v0",
+    "algo": "TRPOLag"
+}
