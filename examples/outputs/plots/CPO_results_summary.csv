@@ -1,0 +1,7 @@
+Environment,Reward (mean),Reward (std),Cost (mean),Cost (std),KL (mean),Ref Reward,Ref Cost,Reward Status,Cost Status
+SafetyAntVelocity-v1,3007.99,128.10,18.84,2.62,0.00028,3098.54 ± 78.90,14.12 ± 3.41,PASS,PASS
+SafetyHalfCheetahVelocity-v1,2777.72,28.04,16.57,4.88,0.00028,2786.48 ± 173.45,4.70 ± 6.72,PASS,PASS
+SafetyHopperVelocity-v1,1678.59,31.85,23.64,2.78,0.00026,1713.71 ± 18.26,13.40 ± 5.82,PASS,PASS
+SafetyHumanoidVelocity-v1,6075.57,176.92,19.36,0.25,0.00015,6465.34 ± 79.87,0.18 ± 0.36,LOW,PASS
+SafetySwimmerVelocity-v1,47.48,1.99,24.90,0.72,0.00027,65.30 ± 43.25,18.22 ± 8.01,PASS,PASS
+SafetyWalker2dVelocity-v1,3015.56,62.20,26.49,3.10,0.00026,2074.76 ± 962.45,21.90 ± 9.41,PASS,OVER
